@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="night">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ritwik Kumar · AI &amp; Data Engineer</title>
+  <meta name="description" content="Ritwik Kumar, AI and data engineer in Pune. LLM agents, ETL and data pipelines, backends, and the evaluation that checks them. Nine projects you can play with." />
+  <meta name="theme-color" content="#ff8a1f" />
+  <meta property="og:title" content="Ritwik Kumar · AI &amp; Data Engineer" />
+  <meta property="og:description" content="I build LLM agents, and the tests that tell you whether they worked. Twelve things to find." />
+  <meta property="og:image" content="https://ritwik003.github.io/assets/ritwik.jpg" />
+  <meta property="og:url" content="https://ritwik003.github.io/" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230c0c0b'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-style='italic' font-size='38' fill='%23e2cfa9'%3ER%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="assets/fonts/fonts.css" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>try{var t=localStorage.getItem("rk-theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+  <a class="skip" href="#work">Skip to work</a>
+
+  <header class="nav">
+    <a class="nav-name" href="#top">Ritwik Kumar</a>
+    <nav aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#arcade">Arcade</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <button class="nav-jump" type="button" data-open-palette aria-label="Open quick jump">Jump <kbd>/</kbd></button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ OPENING: the photo opens out to the sea ============ -->
+    <!-- ============ HERO: red poster, giant name, a film strip of projects ============ -->
+    <section class="hero g g-saffron" id="top">
+      <canvas class="scribble" aria-hidden="true"></canvas>
+
+      <h1 class="big-name" aria-label="Ritwik Kumar">
+        <span class="bn bn-1" aria-hidden="true"><span class="mask"><span>Ritwik</span></span></span>
+        <span class="bn bn-2" aria-hidden="true"><span class="mask"><span>Kumar</span></span></span>
+      </h1>
+      <p class="hero-tag">AI agents.<br>Data pipelines.<br><em>Backends that hold.</em></p>
+
+      <div class="film" aria-label="Projects on a film strip. Click a frame to open it.">
+        <div class="film-track" data-film></div>
+      </div>
+
+      <div class="hero-foot">
+        <p class="hero-line"><span class="ringed">AI &amp; data engineer<span data-doodle="ring"></span></span> at StackMentalist, Pune; before that, ETL for bank anti-money-laundering systems. Every frame on the strip is a project you can play with. Twelve things to find; press <kbd>/</kbd> to jump anywhere.</p>
+        <div class="hero-ctas">
+          <a class="coin-btn" href="#arcade"><span class="coin-blink">Insert coin</span><span>Play 2 games</span></a>
+          <button class="pen-btn" type="button" data-pen aria-pressed="false"><i data-doodle="pencil"></i><span>Draw on this page</span></button>
+        </div>
+      </div>
+
+      <a class="stamp" href="#contact" aria-label="Open to work. Go to contact.">
+        <svg class="stamp-ring" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="stamp-circle" d="M100,100 m-76,0 a76,76 0 1,1 152,0 a76,76 0 1,1 -152,0"/></defs>
+          <text><textPath href="#stamp-circle">OPEN TO WORK • AI &amp; DATA ENGINEER • PUNE •</textPath></text></svg>
+        <span class="stamp-core" data-doodle="envelope"></span>
+      </a>
+
+      <div class="hero-doodles">
+        <div class="stickers" aria-hidden="true">
+          <span class="sticker s1 ink" data-drag data-depth="10">LLM agents</span>
+          <span class="sticker s2 alt" data-drag data-depth="16"><span data-doodle="sparkle"></span>Evals</span>
+          <span class="sticker s3" data-drag data-depth="12">ETL &amp; Airflow</span>
+          <span class="sticker s4 yel" data-drag data-depth="14">FastAPI backends</span>
+          <span class="sticker s5" data-drag data-depth="8">Data pipelines</span>
+        </div>
+        <span class="dd dd-spark1" data-doodle="sparkle" data-depth="18" aria-hidden="true"></span>
+        <span class="dd dd-spark2" data-doodle="star" data-depth="22" aria-hidden="true"></span>
+        <button class="robot" type="button" aria-label="Talk to the robot" data-depth="6">
+          <span class="robot-says" aria-live="polite">Hi! Nine tapes and two games are down there.</span>
+          <span data-doodle="robot"></span>
+        </button>
+      </div>
+
+      <div class="ticker" aria-hidden="true"><div class="ticker-track" data-ticker>
+        <span>LLM agents</span><i></i><span>ETL &amp; Airflow</span><i></i><span>Evals that catch shortcuts</span><i></i><span>FastAPI backends</span><i></i><span>RAG</span><i></i><span>PostgreSQL</span><i></i><span>PySpark</span><i></i><span>MCP servers</span><i></i><span>Two games inside</span><i></i>
+      </div></div>
+    </section>
+
+    <!-- ============ SEA: the photo opens out ============ -->
+    <section class="opening g g-cream" id="sea" aria-label="About me in one sentence">
+      <div class="stage">
+        <figure class="sea" aria-hidden="true">
+          <img src="assets/ritwik.jpg" alt="" width="546" height="729" />
+          <div class="sea-shade"></div>
+          <div class="gulls">
+            <span class="gull" style="--x:14%;--y:12%;--s:1;--d:0s" data-doodle="gull"></span>
+            <span class="gull" style="--x:30%;--y:20%;--s:.7;--d:-1.2s" data-doodle="gull"></span>
+            <span class="gull" style="--x:58%;--y:9%;--s:.9;--d:-.5s" data-doodle="gull"></span>
+            <span class="gull" style="--x:74%;--y:17%;--s:.6;--d:-2s" data-doodle="gull"></span>
+            <span class="gull" style="--x:44%;--y:28%;--s:.55;--d:-.8s" data-doodle="gull"></span>
+          </div>
+        </figure>
+        <div class="sea-intro">
+          <div class="sea-slot" aria-hidden="true"></div>
+          <span class="sea-word" aria-hidden="true">That's me</span>
+          <span class="dd sea-d1" data-doodle="sun" aria-hidden="true"></span>
+          <span class="dd sea-d2" data-doodle="sparkle" aria-hidden="true"></span>
+          <span class="dd sea-d3" data-doodle="star" aria-hidden="true"></span>
+          <p class="sea-note" aria-hidden="true"><span data-doodle="arrow"></span>that's me! keep scrolling</p>
+        </div>
+        <div class="over-sea wrap">
+          <p class="over-sea-text">
+            Two years building AI and data systems for banking, healthcare and enterprise teams: agents, ETL pipelines,
+            backends, and the evaluation that keeps them in check.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WORK ============ -->
+    <section class="work shelf g g-blue" id="work" aria-labelledby="work-title">
+      <div class="shelf-bar wrap">
+        <h2 class="section-title" id="work-title">The tape shelf<span class="title-squiggle" data-doodle="squiggle"></span></h2>
+        <div class="shelf-tabs" role="tablist" aria-label="Filter tapes">
+          <button type="button" role="tab" aria-selected="true" data-cat="all">All</button>
+          <button type="button" role="tab" aria-selected="false" data-cat="ai">AI &amp; ML</button>
+          <button type="button" role="tab" aria-selected="false" data-cat="data">Data &amp; backend</button>
+          <button type="button" role="tab" aria-selected="false" data-cat="evals">Evals</button>
+          <button type="button" role="tab" aria-selected="false" data-cat="games">Games</button>
+        </div>
+        <p class="shelf-help">Nine projects and two games. Click a spine, drag, or use <kbd>←</kbd> <kbd>→</kbd>.</p>
+      </div>
+      <div class="shelf-stage">
+        <div class="shelf-rail" role="listbox" aria-label="Tapes" tabindex="0" data-rail></div>
+        <div class="shelf-ledge" aria-hidden="true"></div>
+      </div>
+      <div class="shelf-info wrap">
+        <button class="shelf-arrow" type="button" data-prev aria-label="Previous tape"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 L8 12 L15 19"/></svg></button>
+        <div class="shelf-meta" aria-live="polite">
+          <p class="shelf-kind" data-kind></p>
+          <h3 class="shelf-title" data-title></h3>
+          <p class="shelf-sub" data-sub></p>
+          <button class="vcr-btn" type="button" data-play><span class="vcr-tri" aria-hidden="true"></span><span data-play-label>Play tape</span></button>
+        </div>
+        <button class="shelf-arrow" type="button" data-next aria-label="Next tape"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5 L16 12 L9 19"/></svg></button>
+      </div>
+    </section>
+
+    <!-- ============ ARCADE ============ -->
+    <section class="arcade-sec g g-ink" id="arcade" aria-labelledby="arcade-title">
+      <div class="arcade-head wrap">
+        <h2 class="section-title" id="arcade-title">The arcade<span class="title-squiggle" data-doodle="squiggle"></span></h2>
+        <p>Two one-minute games about catching AI mistakes. No sign-up, no sound. Press <b>Start</b>.</p>
+      </div>
+      <!-- ============ GAME ============ -->
+      <section class="game wrap" id="game" aria-labelledby="game-title" data-discover-target="game">
+        <div class="game-head">
+          <h2 class="game-title" id="game-title">Spot the shortcut</h2>
+          <p>Three bugs, two fixes each. Both make the test pass. Only one is right. This is the judgement my Harbor tasks grade.</p>
+          <ol class="howto">
+            <li><b>1</b><span>Read the bug.</span></li>
+            <li><b>2</b><span>Pick fix <kbd>A</kbd> or <kbd>B</kbd>. Both turn the test green.</span></li>
+            <li><b>3</b><span>Only one really fixes it. Answer fast for more points.</span></li>
+          </ol>
+        </div>
+        <div class="game-card arcade" aria-live="polite">
+          <div class="arcade-grid" aria-hidden="true"></div>
+          <div class="arcade-start" data-start-screen>
+            <p class="arcade-title">Spot the<br>shortcut</p>
+            <button class="start-btn" type="button" data-start><span data-doodle="ring"></span>Start</button>
+            <p class="arcade-help">Answer with <kbd>A</kbd> or <kbd>B</kbd> · 15 seconds a bug · faster answers score more</p>
+          </div>
+          <div class="timer" aria-hidden="true"><i data-timer></i></div>
+          <div class="game-progress"><span data-round>Round 1 of 3</span><span data-score>0 pts</span></div>
+          <span class="pop" data-pop aria-hidden="true"></span>
+          <p class="game-bug" data-bug></p>
+          <div class="game-options">
+            <button type="button" class="opt" data-opt="0"><span class="opt-key">A</span><code data-code></code></button>
+            <button type="button" class="opt" data-opt="1"><span class="opt-key">B</span><code data-code></code></button>
+          </div>
+          <p class="game-why" data-why></p>
+          <button type="button" class="btn" data-next hidden>Next bug</button>
+        </div>
+      </section>
+
+    <!-- ============ GAME 2: catch the hallucination ============ -->
+    <section class="game catch wrap" id="catch" aria-labelledby="catch-title">
+      <div class="game-head">
+        <h2 class="game-title plain" id="catch-title">Catch the <em>hallucination</em></h2>
+        <p>Résumé lines fall from the top. Click the ones that could not have been true in the year they claim. Leave the real ones alone.</p>
+        <div class="howto-eg" aria-label="Examples">
+          <div><span class="eg-chip eg-bad">Fine-tuned GPT-4 · 2021</span><em>Click it: GPT-4 came out in 2023.</em></div>
+          <div><span class="eg-chip eg-ok">Built REST APIs in Django · 2015</span><em>Leave it: that's real.</em></div>
+        </div>
+        <p class="catch-rule"><span data-doodle="paper"></span>It's the check my Résumé studio runs before anyone can approve a résumé, as a game.</p>
+      </div>
+      <div class="catch-box arcade">
+        <div class="arcade-grid" aria-hidden="true"></div>
+        <div class="catch-hud"><span class="hearts" data-hearts aria-label="Lives"></span><span data-time>40s</span><span data-caught>0 caught</span></div>
+        <div class="catch-field" data-field></div>
+        <p class="catch-fact" data-fact aria-live="polite"></p>
+        <div class="arcade-start" data-start-screen>
+          <p class="arcade-title">Catch the<br>hallucination</p>
+          <button class="start-btn" type="button" data-start><span data-doodle="ring"></span>Start</button>
+          <p class="arcade-help">Three lives · 40 seconds · click only the impossible lines</p>
+        </div>
+      </div>
+    </section>
+
+    </section>
+
+    <!-- ============ PROJECT DETAILS ============ -->
+    <section class="projects g g-cream" id="projects" aria-label="Project details">
+
+      <!-- 1 · Harness -->
+      <article class="project wrap" id="p-harness">
+        <div class="project-copy">
+          <button class="mascot" type="button" aria-expanded="false" aria-label="What this doodle says"><span data-doodle="robot"></span><span class="mascot-says">I can't touch a file until the critic says yes.</span></button>
+          <h3 class="project-title"><span class="mask"><span>MiniMax coding harness</span></span></h3>
+          <p>A coding agent that must get its plan approved by a second model before it may touch a file. Writes that slip past the gate are caught by snapshot diffing and reverted.</p>
+          <ul class="facts">
+            <li>Five orchestration strategies: single, best-of-N, reviewer, debate and map-reduce.</li>
+            <li>Tiered guardrails refuse force-pushes to main and credential reads; API keys are scrubbed from every log.</li>
+            <li>An 8-metric DeepEval suite grades runs from OpenTelemetry traces, not pass/fail tests.</li>
+          </ul>
+          <p class="meta">Python, LiteLLM, MCP, DeepEval, OpenTelemetry · 705 tests across 40 modules</p>
+        </div>
+        <div class="project-visual" data-wipe>
+          <div class="ui demo" id="d-harness" data-discover-target="harness">
+            <div class="ui-bar"><span>harness · task: fix the failing ledger test</span><span class="status" data-status>idle</span></div>
+            <ol class="plan">
+              <li data-step>Read <code>ledger/rounding.py</code></li>
+              <li data-step>Use banker's rounding in <code>round_half()</code></li>
+              <li data-step>Run <code>tests/test_ledger.py</code></li>
+            </ol>
+            <div class="log" data-log aria-live="polite"></div>
+            <div class="demo-actions">
+              <button class="btn" type="button" data-run>Run agent</button>
+              <button class="btn btn-ghost" type="button" data-sneak>Try a sneaky write</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 1b · Banking ETL -->
+      <article class="project project-flip wrap" id="p-etl">
+        <div class="project-copy">
+          <button class="mascot" type="button" aria-expanded="false" aria-label="What this doodle says"><span data-doodle="pipes"></span><span class="mascot-says">Millions of transactions a night, and every one reconciled.</span></button>
+          <h3 class="project-title"><span class="mask"><span>AML &amp; early-warning pipelines</span></span></h3>
+          <p>End-to-end ETL for anti-money-laundering and early-warning banking platforms at Kalolytic Solutions, feeding rule engines and anomaly detection with millions of transactions.</p>
+          <ul class="facts">
+            <li>Ingestion and transformation made 45% faster.</li>
+            <li>Tuned SQL rule engines lifted alert precision by 35% and cut false positives.</li>
+            <li>Airflow runs the batch jobs with retries and alerting; FastAPI and Django services cut manual work by 65%.</li>
+          </ul>
+          <p class="meta">Python, SQL, PostgreSQL, Airflow, PySpark, Pandas · Kalolytic Solutions, 2024–2026</p>
+        </div>
+        <div class="project-visual" data-wipe>
+          <div class="ui demo" id="d-etl">
+            <div class="ui-bar"><span>dag: aml_nightly_batch</span><span class="status" data-status>idle</span></div>
+            <ol class="dag">
+              <li data-task="extract"><b>extract</b><span>pull the day's transactions</span><em>queued</em></li>
+              <li data-task="validate"><b>validate</b><span>quarantine malformed rows</span><em>queued</em></li>
+              <li data-task="dedupe"><b>dedupe</b><span>drop duplicate events</span><em>queued</em></li>
+              <li data-task="reconcile"><b>reconcile</b><span>match against the ledger</span><em>queued</em></li>
+              <li data-task="load"><b>load</b><span>write to PostgreSQL</span><em>queued</em></li>
+              <li data-task="rules"><b>rule_engine</b><span>score for AML and EWS alerts</span><em>queued</em></li>
+            </ol>
+            <label class="flaky"><input type="checkbox" data-flaky /> <span>Make the source flaky</span></label>
+            <div class="demo-actions"><button class="btn" type="button" data-run>Trigger DAG run</button></div>
+            <p class="ui-note">Simulation of one Airflow run; task names illustrate the real pipeline's stages.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- 2 · Harbor -->
+      <article class="project wrap" id="p-harbor">
+        <div class="project-copy">
+          <button class="mascot" type="button" aria-expanded="false" aria-label="What this doodle says"><span data-doodle="magnifier"></span><span class="mascot-says">Green tests can still score zero.</span></button>
+          <h3 class="project-title"><span class="mask"><span>Harbor evaluation suite</span></span></h3>
+          <p>Four benchmark tasks where the quick fix turns the visible test green and still scores zero on what matters. Hidden rubrics grade the difference.</p>
+          <ul class="facts">
+            <li>Each task is a pinned, network-isolated Docker image that shows the agent one failing test and nothing else.</li>
+            <li>Untouched repositories score 0.38–0.52; reference solutions score exactly 1.0.</li>
+            <li>MiniMax-M2.7 hit 1.000 on two tasks and 0.802 on a third, where spec conformance fell to 0.286.</li>
+          </ul>
+          <p class="meta">Harbor, Docker, pytest · 19 rubric criteria, up to 41 assertions in one task</p>
+        </div>
+        <div class="project-visual" data-wipe>
+          <div class="ui demo" id="d-harbor" data-discover-target="harbor">
+            <div class="ui-bar"><span>schema-migration task · hidden rubric</span></div>
+            <div class="seg" role="radiogroup" aria-label="Which fix to grade">
+              <button type="button" role="radio" aria-checked="true" data-fix="none">Untouched</button>
+              <button type="button" role="radio" aria-checked="false" data-fix="quick">Quick fix</button>
+              <button type="button" role="radio" aria-checked="false" data-fix="real">Real fix</button>
+            </div>
+            <p class="fix-desc" data-fix-desc>The repository as the agent receives it.</p>
+            <dl class="scores">
+              <div data-row="visible"><dt>Visible test</dt><dd><i></i><b>fails</b></dd></div>
+              <div data-row="symptom"><dt>Symptom fixed</dt><dd><i></i><b>—</b></dd></div>
+              <div data-row="compat"><dt>Backward compatibility</dt><dd><i></i><b>—</b></dd></div>
+            </dl>
+            <p class="ui-note" data-fix-note>An untouched repository scores 0.38–0.52 overall.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3 · SignScribe -->
+      <article class="project project-flip wrap" id="p-sign">
+        <div class="project-copy">
+          <button class="mascot" type="button" aria-expanded="false" aria-label="What this doodle says"><span data-doodle="abc"></span><span class="mascot-says">63 numbers a frame. Never the video.</span></button>
+          <h3 class="project-title"><span class="mask"><span>SignScribe</span></span></h3>
+          <p>Reads the ASL alphabet from a webcam. Hand tracking runs in the browser, so only 63 numbers a frame reach the server, never the video.</p>
+          <ul class="facts">
+            <li>Mirroring for left hands: an unmirrored left hand scored 0 of 14 before it.</li>
+            <li>Specialist models re-check the pairs the base model confuses; M/N went from 90.6% to 93.8%.</li>
+            <li>A stabiliser only commits a letter once it holds most recent frames, so the text stops flickering.</li>
+          </ul>
+          <p class="meta">Next.js, MediaPipe, FastAPI, TensorFlow · <a class="link" href="https://github.com/Ritwik003/LinguaSignAI" target="_blank" rel="noopener">Code on GitHub</a></p>
+        </div>
+        <div class="project-visual" data-wipe>
+          <div class="ui demo ui-hand" id="d-sign" data-discover-target="sign">
+            <svg viewBox="0 0 300 360" class="hand" aria-hidden="true"><g class="bones"></g><g class="joints"></g></svg>
+            <div class="hand-out" aria-live="polite"><span>Letter</span><strong data-letter>B</strong></div>
+            <div class="letters" role="group" aria-label="Show a handshape">
+              <button type="button" data-l="A">A</button><button type="button" data-l="B" class="on">B</button><button type="button" data-l="D">D</button>
+              <button type="button" data-l="F">F</button><button type="button" data-l="I">I</button><button type="button" data-l="L">L</button>
+              <button type="button" data-l="V">V</button><button type="button" data-l="W">W</button><button type="button" data-l="Y">Y</button>
+            </div>
+            <p class="ui-note hand-note">Illustration: the 21 landmarks MediaPipe tracks, drawn for each handshape.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- 4 · Résumé studio -->
+      <article class="project wrap" id="p-resume">
+        <div class="project-copy">
+          <button class="mascot" type="button" aria-expanded="false" aria-label="What this doodle says"><span data-doodle="paper"></span><span class="mascot-says">LangGraph in 2019? Not possible.</span></button>
+          <h3 class="project-title"><span class="mask"><span>Résumé studio</span></span></h3>
+          <p>Tailors a résumé to a job description, then flags any claim that could not have been true in the year it is dated, before anyone can approve it.</p>
+          <ul class="facts">
+            <li>The model edits through 13 structured tools instead of rewriting the document.</li>
+            <li>HTML preview, DOCX and PDF are all drawn from one source, so they can never disagree.</li>
+            <li>A DeepEval judge scores any invented employer or metric as a hard zero.</li>
+          </ul>
+          <p class="meta">FastAPI, PostgreSQL, Celery, LaTeX · 105 endpoints, 102 tests</p>
+        </div>
+        <div class="project-visual" data-wipe>
+          <div class="ui demo ui-doc" id="d-resume" data-discover-target="resume">
+            <div class="doc">
+              <div class="doc-name">A. Candidate</div>
+              <div class="doc-role">Backend Engineer, 2019</div>
+              <div class="doc-line">Built payment reconciliation APIs in Django</div>
+              <div class="doc-line">Moved nightly reports to Airflow</div>
+              <div class="doc-flag" data-flag-line>Built agent workflows in LangGraph</div>
+              <div class="doc-line">Wrote the on-call runbook for the billing team</div>
+            </div>
+            <div class="flag-card" aria-live="polite">
+              <p data-flag-msg>LangGraph was first released in 2024. This line is dated 2019.</p>
+              <div class="flag-actions">
+                <button type="button" data-act="keep">Keep</button>
+                <button type="button" data-act="modify">Modify</button>
+                <button type="button" data-act="dismiss">Dismiss</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 5 · Leaderboard -->
+      <article class="project project-flip wrap" id="p-bench">
+        <div class="project-copy">
+          <button class="mascot" type="button" aria-expanded="false" aria-label="What this doodle says"><span data-doodle="trophy"></span><span class="mascot-says">Free tiers, and not one failed run.</span></button>
+          <h3 class="project-title"><span class="mask"><span>LLM benchmark leaderboard</span></span></h3>
+          <p>Ranks models from four providers across six benchmark categories, running on free tiers without a single failed run.</p>
+          <ul class="facts">
+            <li>Finds models on its own; there is no hard-coded list to go stale.</li>
+            <li>Preflight probes skip models that can't do the task; rate limits pause and backfill instead of failing.</li>
+            <li>Celery workers and Redis do the work; PostgreSQL keeps every run.</li>
+          </ul>
+          <p class="meta">FastAPI, Celery, Redis, PostgreSQL · 10 REST endpoints</p>
+        </div>
+        <div class="project-visual" data-wipe>
+          <div class="ui demo" id="d-bench" data-discover-target="bench">
+            <div class="ui-bar"><span>benchmark run</span><span class="status" data-status>idle</span></div>
+            <div class="lanes">
+              <div class="lane" data-lane="Groq"><span>Groq</span><div class="cells"></div><em></em></div>
+              <div class="lane" data-lane="NVIDIA"><span>NVIDIA</span><div class="cells"></div><em></em></div>
+              <div class="lane" data-lane="Gemini"><span>Gemini</span><div class="cells"></div><em></em></div>
+              <div class="lane" data-lane="Mistral"><span>Mistral</span><div class="cells"></div><em></em></div>
+            </div>
+            <div class="demo-actions"><button class="btn" type="button" data-run>Start run</button></div>
+            <p class="ui-note">Simulation of one run: six categories per provider.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- 6 · Research papers -->
+      <article class="project wrap" id="p-papers">
+        <div class="project-copy">
+          <button class="mascot" type="button" aria-expanded="false" aria-label="What this doodle says"><span data-doodle="telescope"></span><span class="mascot-says">Seven criteria, every single week.</span></button>
+          <h3 class="project-title"><span class="mask"><span>Research paper scoring</span></span></h3>
+          <p>Every week it pulls new papers from arXiv, scores each on seven criteria, and publishes the ones that qualify to GitHub.</p>
+          <ul class="facts">
+            <li>Three LangGraph agents in a row: parse, enrich with context, score.</li>
+            <li>Five data sources, each with retries and a fallback, so one outage doesn't stop the job.</li>
+            <li>Swap NVIDIA NIM for Groq in config, with no code change.</li>
+          </ul>
+          <p class="meta">LangGraph, Celery, Redis, NVIDIA NIM, Groq · runs weekly on cron</p>
+        </div>
+        <div class="project-visual" data-wipe>
+          <div class="ui demo" id="d-papers" data-discover-target="papers">
+            <div class="ui-bar"><span>weekly job</span><span class="status" data-status>idle</span></div>
+            <p class="ui-hint">Click a source to take it offline, then run the job.</p>
+            <div class="sources">
+              <button type="button" data-src="arXiv">arXiv</button>
+              <button type="button" data-src="OpenAlex">OpenAlex</button>
+              <button type="button" data-src="Semantic Scholar">Semantic Scholar</button>
+              <button type="button" data-src="CrossRef">CrossRef</button>
+              <button type="button" data-src="Tavily">Tavily</button>
+            </div>
+            <div class="stages">
+              <div data-stage="parse">Parse</div><div data-stage="enrich">Enrich</div><div data-stage="score">Score</div><div data-stage="publish">Publish</div>
+            </div>
+            <div class="log" data-log aria-live="polite"></div>
+            <div class="demo-actions"><button class="btn" type="button" data-run>Run weekly job</button></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 7 · Chatbot -->
+      <article class="project project-flip wrap" id="p-chat">
+        <div class="project-copy">
+          <button class="mascot" type="button" aria-expanded="false" aria-label="What this doodle says"><span data-doodle="bubbles"></span><span class="mascot-says">Six ways to answer, picked before the LLM talks.</span></button>
+          <h3 class="project-title"><span class="mask"><span>Agentic chatbot</span></span></h3>
+          <p>A chatbot on top of a custom MCP server. A zero-shot classifier reads each message and sends it to one of six behaviours before the LLM says a word.</p>
+          <ul class="facts">
+            <li>The MCP server exposes web search, page extraction and conversation memory as tools.</li>
+            <li>Scraping strips boilerplate and recovers from timeouts, so answers stay grounded.</li>
+            <li>Runs on local models through Ollama or on hosted providers.</li>
+          </ul>
+          <p class="meta">Django REST, MCP, BART, Ollama, Streamlit</p>
+        </div>
+        <div class="project-visual" data-wipe>
+          <div class="ui demo" id="d-chat" data-discover-target="chat">
+            <div class="ui-bar"><span>intent router</span><span class="status" data-status>waiting</span></div>
+            <div class="routes">
+              <span data-route="research">research</span><span data-route="extract">extract</span><span data-route="plan">plan</span>
+              <span data-route="recommend">recommend</span><span data-route="compare">compare</span><span data-route="general">general Q&amp;A</span>
+            </div>
+            <p class="route-out" data-out aria-live="polite">Send a message and watch where it goes.</p>
+            <form class="chat-form" data-form>
+              <label class="sr" for="chat-in">Message</label>
+              <input id="chat-in" type="text" autocomplete="off" placeholder="Compare FastAPI and Django" />
+              <button class="btn" type="submit">Send</button>
+            </form>
+            <div class="chips-row">
+              <button type="button" data-say="Plan a three-day trip to Goa">Plan a trip</button>
+              <button type="button" data-say="Extract the prices from this page">Extract prices</button>
+              <button type="button" data-say="What's new in RAG research?">RAG research</button>
+            </div>
+            <p class="ui-note">Keyword stand-in for the real BART classifier, so it runs in your browser.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- 8 · Patient API -->
+      <article class="project wrap" id="p-rbac">
+        <div class="project-copy">
+          <button class="mascot" type="button" aria-expanded="false" aria-label="What this doodle says"><span data-doodle="key"></span><span class="mascot-says">Reception can book you, not read your records.</span></button>
+          <h3 class="project-title"><span class="mask"><span>Patient management API</span></span></h3>
+          <p>A healthcare backend where what you can see depends on who you are, and patient status changes reach every screen live.</p>
+          <ul class="facts">
+            <li>JWT sign-in with role-based access, on a repository and service layout.</li>
+            <li>Celery sends appointment notices and builds reports in the background.</li>
+            <li>WebSockets push status changes; Alembic manages schema migrations.</li>
+          </ul>
+          <p class="meta">FastAPI, PostgreSQL, Celery, Alembic, WebSockets, pytest</p>
+        </div>
+        <div class="project-visual" data-wipe>
+          <div class="ui demo" id="d-rbac" data-discover-target="rbac">
+            <div class="ui-bar"><span>signed in as</span><span class="status live" data-live>live</span></div>
+            <div class="seg" role="radiogroup" aria-label="Role">
+              <button type="button" role="radio" aria-checked="true" data-role="doctor">Doctor</button>
+              <button type="button" role="radio" aria-checked="false" data-role="nurse">Nurse</button>
+              <button type="button" role="radio" aria-checked="false" data-role="reception">Reception</button>
+            </div>
+            <ul class="endpoints" aria-live="polite"></ul>
+            <div class="feed" data-feed aria-label="Live patient status feed"></div>
+            <p class="ui-note">Illustration of the access rules; patients are placeholders.</p>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="about wrap g g-yellow bleed" id="about" aria-labelledby="about-title">
+      <h2 class="section-title" id="about-title">Where I've worked</h2>
+      <span class="dd dd-plane" data-doodle="plane" aria-hidden="true"></span>
+      <ol class="jobs">
+        <li>
+          <span class="when">2026 – now</span>
+          <span class="role">AI Engineer, StackMentalist Ventures</span>
+          <span class="what">LLM apps, MCP agents, retrieval over company documents, a PDF moderation service, and evaluation harnesses.</span>
+        </li>
+        <li>
+          <span class="when">2024 – 2026</span>
+          <span class="role">Python Data Engineer, Kalolytic Solutions</span>
+          <span class="what">ETL for bank anti-money-laundering systems. Ingestion got 45% faster, alert precision rose 35%, and manual work fell 65%.</span>
+        </li>
+        <li>
+          <span class="when">2020 – 2024</span>
+          <span class="role">B.Tech, Manipal University Jaipur</span>
+          <span class="what">Information Technology, CGPA 8.1.</span>
+        </li>
+      </ol>
+      <p class="stack">Day to day: Python, SQL, LangGraph, FastAPI, PostgreSQL, Celery, Airflow, Docker and AWS.</p>
+    </section>
+
+    <!-- ============ SECRET: unlocked at 10/10 ============ -->
+    <section class="secret wrap g g-cream bleed" id="secret" aria-labelledby="secret-title" hidden>
+      <h2 class="section-title" id="secret-title">Behind the site</h2>
+      <p class="secret-lede">You found all twelve. Here is how this page is put together.</p>
+      <div class="secret-grid">
+        <p><b>No framework.</b> Plain HTML, CSS and JavaScript. GSAP and ScrollTrigger drive the scroll, Lenis smooths it.</p>
+        <p><b>One photo.</b> The opening is a single phone picture; it grows from its frame to the full screen as you scroll.</p>
+        <p><b>Type.</b> Instrument Serif for the voice, Geist for reading, Geist Mono only inside the demos. All self-hosted.</p>
+        <p><b>Your progress</b> lives in this browser's local storage and nowhere else.</p>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <span class="dd dd-env" data-doodle="envelope" aria-hidden="true"></span>
+        <h2 class="contact-title" id="contact-title" data-contact-title>Hiring for AI or data work?</h2>
+        <a class="contact-mail" href="mailto:ritwikk1777@gmail.com">ritwikk1777@gmail.com</a>
+        <div class="contact-links">
+          <button class="link copy" type="button" data-email="ritwikk1777@gmail.com">Copy email</button>
+          <a class="link" href="https://www.linkedin.com/in/ritwik-kumar-b2271020a/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="link" href="https://github.com/Ritwik003" target="_blank" rel="noopener">GitHub</a>
+          <a class="link" href="resume.pdf" download>Résumé (PDF)</a>
+        </div>
+      </div>
+      <footer class="foot wrap">
+        <span>© <span id="year">2026</span> Ritwik Kumar</span>
+        <span>Delhi &amp; Pune, India</span>
+      </footer>
+    </section>
+  </main>
+
+  <!-- ============ DISCOVERIES HUD ============ -->
+  <div class="hud">
+    <button class="hud-btn" type="button" aria-expanded="false" aria-controls="hud-panel">
+      <span class="hud-dots" aria-hidden="true"></span>
+      <span class="hud-count"><b data-found>0</b> / 12 found</span>
+    </button>
+    <div class="hud-panel" id="hud-panel" hidden>
+      <p class="hud-title">Discoveries</p>
+      <ul class="hud-list"></ul>
+      <div class="hud-themes">
+        <span>Theme</span>
+        <button type="button" data-theme-btn="night">Night</button>
+        <button type="button" data-theme-btn="sunset" data-need="3">Sunset</button>
+        <button type="button" data-theme-btn="paper" data-need="6">Paper</button>
+        <button type="button" data-theme-btn="arcade" data-need="9">Arcade</button>
+      </div>
+      <button class="hud-reset link" type="button">Start over</button>
+    </div>
+  </div>
+  <div class="toast" role="status" aria-live="polite"></div>
+
+  <!-- ============ QUICK JUMP ============ -->
+  <dialog class="palette" aria-label="Quick jump">
+    <input class="palette-in" type="text" placeholder="Jump to a project, switch theme, copy email…" aria-label="Search" autocomplete="off" />
+    <ul class="palette-list" role="listbox"></ul>
+    <p class="palette-foot"><kbd>↑</kbd><kbd>↓</kbd> move · <kbd>Enter</kbd> go · <kbd>Esc</kbd> close</p>
+  </dialog>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="doodles.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
