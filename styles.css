@@ -1095,3 +1095,12 @@ html:not(.anim) .sea-shade { opacity: 1; }
   .hero .robot { top: calc(86px + 21vw + 120px); right: 4%; width: 70px; }
 }
 @media (max-width: 900px) { .hero .robot { bottom: auto; left: auto; } }
+/* robot stands on top of KUMAR (like the cat on MEW); stickers clear of the tagline */
+@media (min-width: 901px) {
+  .hero .robot { left: auto; right: calc(var(--pad) + 6%); bottom: calc(60px + min(21.5vw, 33vh) * .78); width: 112px; }
+  .hero .robot-says { right: 96%; bottom: 58%; width: 210px; }
+  .hero .s1 { --l: 57%; --t: 11%; }
+  .hero .s4 { --l: 64%; --t: 19%; }
+  .hero .s3 { --l: 60%; --t: 29%; }
+}
+@media (min-width: 901px) and (max-height: 780px) { .hero .robot-says { display: none; } .hero .robot { width: 92px; } }
