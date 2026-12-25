@@ -1104,3 +1104,5 @@ html:not(.anim) .sea-shade { opacity: 1; }
   .hero .s3 { --l: 60%; --t: 29%; }
 }
 @media (min-width: 901px) and (max-height: 780px) { .hero .robot-says { display: none; } .hero .robot { width: 92px; } }
+/* name in creamy white on saffron; a soft warm shadow keeps the letters crisp */
+.bn-1, .bn-2 { color: #fff4e4; text-shadow: 0 .03em 0 rgba(150, 70, 0, .28), 0 .08em .18em rgba(120, 50, 0, .22); }
